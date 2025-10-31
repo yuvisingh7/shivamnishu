@@ -1,0 +1,121 @@
+@import url('https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;500&display=swap');
+
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background: url('https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=1200&q=80') no-repeat center/cover;
+  color: #fff;
+  text-align: center;
+  overflow-x: hidden;
+}
+
+.overlay {
+  position: fixed;
+  width: 100%;
+  height: 100%;
+  top: 0;
+  left: 0;
+  background: rgba(0,0,0,0.5);
+  z-index: -1;
+}
+
+header {
+  padding: 60px 20px 20px;
+  font-family: 'Great Vibes', cursive;
+  animation: fadeIn 2s ease-in;
+}
+
+header h1 {
+  font-size: 3em;
+  color: #ffdde1;
+}
+
+#countdown {
+  margin: 30px 0;
+}
+
+#timer {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  font-size: 1.2em;
+}
+
+#timer div {
+  background: rgba(255,255,255,0.1);
+  padding: 15px 25px;
+  border-radius: 15px;
+  backdrop-filter: blur(8px);
+}
+
+#gallery {
+  margin-top: 40px;
+}
+
+.slider {
+  width: 80%;
+  margin: auto;
+  position: relative;
+  overflow: hidden;
+  border-radius: 20px;
+}
+
+.slide {
+  display: none;
+}
+
+.slide.active {
+  display: block;
+  animation: fade 2s ease;
+}
+
+.slide img {
+  width: 100%;
+  border-radius: 20px;
+}
+
+.card {
+  background: rgba(255,255,255,0.1);
+  margin: 40px auto;
+  width: 80%;
+  padding: 30px;
+  border-radius: 20px;
+  backdrop-filter: blur(10px);
+  animation: slideUp 2s ease;
+}
+
+#rsvp {
+  background: #ffb6c1;
+  color: #5a0b2d;
+  border: none;
+  padding: 12px 25px;
+  border-radius: 25px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: all 0.3s;
+}
+
+#rsvp:hover {
+  background: #ff69b4;
+  transform: scale(1.1);
+}
+
+footer {
+  padding: 20px;
+  font-size: 0.9em;
+  opacity: 0.9;
+}
+
+/* Animations */
+@keyframes fadeIn {
+  from {opacity: 0;}
+  to {opacity: 1;}
+}
+@keyframes fade {
+  from {opacity: 0;}
+  to {opacity: 1;}
+}
+@keyframes slideUp {
+  from {transform: translateY(50px); opacity: 0;}
+  to {transform: translateY(0); opacity: 1;}
+}
